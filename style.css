@@ -1,0 +1,13 @@
+#clock {
+    font-size: 175px;
+    width: 900px;
+    margin: 200px;
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 20px;
+    
+}
+    
+body{
+    background-image: url("https://th.bing.com/th/id/R.38be86b2ee79844be9f85e9234537d66?rik=KctmADmTtvt%2fQQ&riu=http%3a%2f%2fwww.pixelstalk.net%2fwp-content%2fuploads%2f2016%2f10%2fPics-Calming-Download-Free.jpg&ehk=qe5rM32p4AwibEX8fqDifvA9gEZq4KPPg0bep40Diok%3d&risl=&pid=ImgRaw&r=0");
+}
